@@ -1,0 +1,48 @@
+.repo-card {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 16px;
+}
+
+.description {
+    color: #555;
+    margin: 8px 0;
+}
+
+.repo-footer {
+    display: flex;
+    gap: 8px;
+    font-size: 14px;
+    justify-content: space-between;
+}
+
+.avatar {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.username {
+    font-weight: 500;
+}
+
+.star-icon {
+    color: black;
+}
+
+.stars {
+    font-weight: 600;
+}
+
+
+.user-info {
+    display: flex;
+    align-items: left;
+    gap: 0.5rem;
+}
+
+.star-info {
+    display: flex;
+    align-items: right;
+    gap: 0.3rem;
+}

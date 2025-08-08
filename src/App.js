@@ -1,24 +1,25 @@
-import logo from './logo.svg';
+import TrendingPage from './pages/Trending/TrendingPage';
+import SettingsPage from './pages/Settings/SettingsPage';
 import './App.css';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import MainLayout from './layouts/MainLayout';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <div className="app">
+        <div className="main-content">
+          <nav className="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+            <h1 className="page-title">Trending Repos</h1>
+          </nav>
+          <Routes>
+            <Route path="/" element={<TrendingPage />} />
+            <Route path="/settings" element={<SettingsPage />} />
+          </Routes>
+        </div>
+        <MainLayout />
+      </div>
+    </Router>
   );
 }
 
